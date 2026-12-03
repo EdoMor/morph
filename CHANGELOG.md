@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.4 — 2026-12-03
+
+- Structured patch via exact-anchor-editing: def greet(name):.
+- Return 'Hello, {}!'.format(name). Expected: The agent will create a greet function that returns 'Hello, name!'.
+
+Composite score: 61.6 (was 59.5). Produced by Gemma editing Morph through Morph's own agent, accepted only after the conformance suite passed and the score held.
+
 ## v0.1.3 — 2026-11-21
 
 - Structured patch via exact-anchor-editing: def kv_set(self, data):.
